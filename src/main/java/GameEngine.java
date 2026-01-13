@@ -7,6 +7,7 @@ public class GameEngine {
     private int attempts;
     private boolean gameWon;
     private boolean gameOver;
+    private boolean userQuit; //used for the negative number canceling functionality
 
     public GameEngine(int min, int max) {
         this.min = min;
