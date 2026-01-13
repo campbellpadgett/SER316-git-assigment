@@ -65,6 +65,7 @@ public class GameEngineTest {
         assertEquals(1, engine.getMin());
         assertEquals(100, engine.getMax());
     }
+<<<<<<< HEAD
 
     @Test
     public void testQuitWithNegativeNumber() {
@@ -133,4 +134,6 @@ public class GameEngineTest {
         engine.reset();
         assertFalse(engine.isGameOver());
     }
+=======
+>>>>>>> 6cbf3e3 (Revert "Implement max attempts logic and game over condition")
 }
