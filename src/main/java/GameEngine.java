@@ -47,7 +47,7 @@ public class GameEngine {
                 result = new GuessResult(false, "Too high!", attempts);
             }
 
-	    String hint = getHint(guess) // added to allow for merge between dev and feature2
+	    String hint = getHint(guess); // added to allow for merge between dev and feature2
             result.setHint(hint);
             result.setRemainingAttempts(remaining);
 
