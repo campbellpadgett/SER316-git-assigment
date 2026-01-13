@@ -22,6 +22,7 @@ public class GameEngine {
         // Check if user wants to quit (negative number)
         if (guess < 0) {
             userQuit = true;
+	    gameOver = true;
             return new GuessResult(false, "Exiting game...", attempts);
         }
 
@@ -67,6 +68,10 @@ public class GameEngine {
 
     public int getMaxAttempts() {
         return MAX_ATTEMPTS;
+    }
+
+    public boolean hasUserQuit() {
+  	return userQuit;
     }
 
     public int getMin() {

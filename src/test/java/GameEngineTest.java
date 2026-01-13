@@ -65,7 +65,6 @@ public class GameEngineTest {
         assertEquals(1, engine.getMin());
         assertEquals(100, engine.getMax());
     }
-<<<<<<< HEAD
 
     @Test
     public void testQuitWithNegativeNumber() {
@@ -81,7 +80,9 @@ public class GameEngineTest {
         engine.setTarget(50);
         engine.makeGuess(-1);
         assertEquals(0, engine.getAttempts());
+    }
 
+    @Test
     public void testMaxAttemptsReached() {
         engine.setTarget(50);
         for (int i = 0; i < 10; i++) {
@@ -134,6 +135,4 @@ public class GameEngineTest {
         engine.reset();
         assertFalse(engine.isGameOver());
     }
-=======
->>>>>>> 6cbf3e3 (Revert "Implement max attempts logic and game over condition")
 }
