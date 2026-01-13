@@ -15,6 +15,7 @@ public class GameEngine {
         this.max = max;
         this.attempts = 0;
         this.gameWon = false;
+        this.hintsEnabled = true;
         this.userQuit = false;
         this.hintsEnabled = true;
         this.gameOver = false;
@@ -50,6 +51,7 @@ public class GameEngine {
 	    String hint = getHint(guess); // added to allow for merge between dev and feature2
             result.setHint(hint);
             result.setRemainingAttempts(remaining);
+
 
             return result;
         }
